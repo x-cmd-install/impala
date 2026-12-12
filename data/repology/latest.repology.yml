@@ -1,3 +1,92 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: impala
+  binname: impala
+  visiblename: impala
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: TUI for managing wifi
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: impala
+  visiblename: impala
+  version: 0.2.3
+  origversion: null
+  status: outdated
+  summary: TUI for managing wifi
+  maintainers:
+    - nix@ccnlc.eu
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_05
+  srcname: impala
+  visiblename: impala
+  version: 0.2.4
+  origversion: null
+  status: outdated
+  summary: TUI for managing wifi
+  maintainers:
+    - nix@ccnlc.eu
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: impala
+  visiblename: impala
+  version: 0.7.3
+  origversion: null
+  status: outdated
+  summary: TUI for managing wifi
+  maintainers:
+    - nix@ccnlc.eu
+    - saad29nadeem@gmail.com
+  licenses:
+    - GPL-3.0-only
+- repo: chimera
+  subrepo: user
+  srcname: impala
+  binname: impala
+  visiblename: impala
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: TUI frontend for iwd
+  licenses:
+    - GPL-3.0-only
+- repo: chimera
+  subrepo: user
+  srcname: impala
+  binname: impala-doc
+  visiblename: impala-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: TUI frontend for iwd (documentation)
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: impala
+  binname: impala
+  visiblename: impala
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: TUI for managing wifi
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: impala
+  binname: impala
+  visiblename: impala
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: TUI for managing wifi
+  licenses:
+    - GPL-3.0-only
 - repo: aerynos
   srcname: impala
   visiblename: impala
@@ -59,6 +148,32 @@
     - mps@arvanta.net
   licenses:
     - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: impala
+  binname: impala
+  visiblename: impala
+  version: 0.9.0
+  origversion: 0.9.0-r1
+  status: newest
+  summary: TUI for managing iwd
+  maintainers:
+    - mps@arvanta.net
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: impala
+  binname: impala-doc
+  visiblename: impala-doc
+  version: 0.9.0
+  origversion: 0.9.0-r1
+  status: newest
+  summary: TUI for managing iwd (documentation)
+  maintainers:
+    - mps@arvanta.net
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: impala
@@ -107,87 +222,10 @@
   summary: TUI for managing wifi
   licenses:
     - GPL-3.0-only
-- repo: chimera
-  subrepo: user
-  srcname: impala
-  binname: impala
-  visiblename: impala
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: TUI frontend for iwd
-  licenses:
-    - GPL-3.0-only
-- repo: chimera
-  subrepo: user
-  srcname: impala
-  binname: impala-doc
-  visiblename: impala-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: TUI frontend for iwd (documentation)
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: impala
-  binname: impala
-  visiblename: impala
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: TUI for managing wifi
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: impala
-  binname: impala
-  visiblename: impala
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: TUI for managing wifi
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: impala
-  binname: impala
-  visiblename: impala
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: TUI for managing wifi
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_24_11
+- repo: nix_stable_26_05
   srcname: impala
   visiblename: impala
-  version: 0.2.3
-  origversion: null
-  status: outdated
-  summary: TUI for managing wifi
-  maintainers:
-    - nix@ccnlc.eu
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: impala
-  visiblename: impala
-  version: 0.2.4
-  origversion: null
-  status: outdated
-  summary: TUI for managing wifi
-  maintainers:
-    - nix@ccnlc.eu
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: impala
-  visiblename: impala
-  version: 0.7.3
+  version: 0.7.4
   origversion: null
   status: outdated
   summary: TUI for managing wifi
@@ -196,12 +234,12 @@
     - saad29nadeem@gmail.com
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: impala
   visiblename: impala
-  version: 0.7.4
+  version: 0.9.0
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI for managing wifi
   maintainers:
     - nix@ccnlc.eu
@@ -236,17 +274,6 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: impala
-  binname: impala
-  visiblename: impala
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: TUI for managing wifi
-  licenses:
-    - GPL-3.0-only
 - repo: rosa_13
   subrepo: contrib/release
   srcname: impala
