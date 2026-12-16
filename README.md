@@ -46,12 +46,12 @@ Total: **6,998** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 2 | 0 | 1 | 1 | 2 |
-| last60d | 2026-10-16 | 0 | 2 | 0 | 3 | 1 | 2 |
-| 90d | 2026-09-16 | 0 | 4 | 0 | 6 | 1 | 5 |
-| last180d | 2026-06-18 | 3 | 7 | 0 | 13 | 1 | 14 |
-| 360d | 2025-12-20 | 8 | 14 | 0 | 44 | 1 | 31 |
-| last720d | 2024-12-25 | 13 | 30 | 0 | 102 | 1 | 78 |
+| 30d | 2026-11-16 | 0 | 2 | 0 | 1 | 1 | 2 |
+| last60d | 2026-10-17 | 0 | 2 | 0 | 3 | 1 | 2 |
+| 90d | 2026-09-17 | 0 | 4 | 0 | 6 | 1 | 5 |
+| last180d | 2026-06-19 | 3 | 7 | 0 | 13 | 1 | 14 |
+| 360d | 2025-12-21 | 8 | 13 | 0 | 44 | 1 | 31 |
+| last720d | 2024-12-26 | 13 | 30 | 0 | 102 | 1 | 78 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for impala lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:34:31Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:18:18Z._
