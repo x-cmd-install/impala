@@ -36,7 +36,7 @@ Total: **6,998** lines of code across **39** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,911 · **Forks**: 63 · **Open issues**: 117 · **Contributors**: 20
+- **Stars**: 2,910 · **Forks**: 63 · **Open issues**: 117 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **6,998** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-27 | 0 | 2 | 0 | 2 | 1 | 2 |
-| 90d | 2026-09-27 | 0 | 4 | 0 | 6 | 1 | 5 |
-| last180d | 2026-06-29 | 3 | 7 | 0 | 13 | 1 | 14 |
-| 360d | 2025-12-31 | 7 | 13 | 0 | 41 | 1 | 28 |
-| last720d | 2025-01-05 | 13 | 30 | 0 | 102 | 1 | 78 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 2 | 0 | 2 | 1 | 2 |
+| 90d | 2026-09-28 | 0 | 4 | 0 | 6 | 1 | 3 |
+| last180d | 2026-06-30 | 3 | 7 | 0 | 13 | 1 | 14 |
+| 360d | 2026-01-01 | 7 | 13 | 0 | 41 | 1 | 28 |
+| last720d | 2025-01-06 | 13 | 30 | 0 | 102 | 1 | 78 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for impala lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:44:00Z._
