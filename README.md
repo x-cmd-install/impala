@@ -46,12 +46,12 @@ Total: **6,998** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-28 | 0 | 2 | 0 | 2 | 1 | 2 |
-| 90d | 2026-09-28 | 0 | 4 | 0 | 6 | 1 | 3 |
-| last180d | 2026-06-30 | 3 | 7 | 0 | 13 | 1 | 14 |
-| 360d | 2026-01-01 | 7 | 13 | 0 | 41 | 1 | 28 |
-| last720d | 2025-01-06 | 13 | 30 | 0 | 102 | 1 | 78 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-29 | 0 | 2 | 0 | 2 | 1 | 2 |
+| 90d | 2026-09-29 | 0 | 4 | 0 | 6 | 1 | 3 |
+| last180d | 2026-07-01 | 3 | 7 | 0 | 13 | 1 | 14 |
+| 360d | 2026-01-02 | 7 | 13 | 0 | 41 | 1 | 28 |
+| last720d | 2025-01-07 | 13 | 30 | 0 | 101 | 1 | 78 |
 
 ## Release assets
 
@@ -59,18 +59,6 @@ Total: **6,998** lines of code across **39** files in the top 5 languages.
 |-------|-----:|--------|
 | [impala-aarch64-unknown-linux-musl](https://github.com/pythops/impala/releases/download/v0.9.0/impala-aarch64-unknown-linux-musl) | 4.2 MiB | `native/linux/arm64/musl` |
 | [impala-x86_64-unknown-linux-musl](https://github.com/pythops/impala/releases/download/v0.9.0/impala-x86_64-unknown-linux-musl) | 4.9 MiB | `native/linux/x64/musl` |
-
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/impala). **18** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.9.0` | ✅ latest |
-| Nix unstable | `0.9.0` | ✅ latest |
-| Void | `0.9.0` | ✅ latest |
-| Alpine edge | `0.9.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.0` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +69,4 @@ Install metadata for impala lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:44:00Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:19:11Z._
